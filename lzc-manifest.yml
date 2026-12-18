@@ -13,8 +13,8 @@ application:
 services:
   forgejo-server:
     # forgejoclone/forgejo:15.0.3
-    # upstream: codeberg.org/forgejo/forgejo:17.0.3
-    image: registry.lazycat.cloud/czyt/forgejo/forgejo:c1c36491f52c3698
+    # upstream: codeberg.org/forgejo/forgejo:17.0.4
+    image: registry.lazycat.cloud/czyt/forgejo/forgejo:e7b8dae9680e5933
     environment:
       - USER_UID=1000
       - USER_GID=1000
